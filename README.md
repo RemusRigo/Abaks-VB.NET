@@ -30,6 +30,10 @@ See the [User's Guide](Users%20Guide.md) for downloads, runtimes, installation a
 ![VB.NET](https://img.shields.io/badge/Language-VB.NET-blue)
 ![IDE](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
 <br>
+![.NET4.8](https://img.shields.io/badge/Runtime-.NET%204.8-lightblue)
+![.NET8.0](https://img.shields.io/badge/Runtime-.NET%208.0-lightblue)
+![.NET10.0](https://img.shields.io/badge/Runtime-.NET%2010.0-lightblue)
+<br>
 ![status](https://img.shields.io/badge/status-on%20hold-yellow)
 <br>
 ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/RemusRigo/Abaks-VB.NET/total)
@@ -38,6 +42,7 @@ See the [User's Guide](Users%20Guide.md) for downloads, runtimes, installation a
 
 ## 🗺️ Roadmap
 
+* 2026-11-26: Fix: IDE error for multiple frameworks
 * 2026-11-26: Add: .NET 4.8 framework
 * 2026-09-12: Add: .ico: [Calculator](https://icon-icons.com/icon/calculator/2972) by [Icons8](https://icon-icons.com/authors/10-icons8)
 * 2026-09-12: Add: key press support
